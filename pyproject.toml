@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "cron-explainer"
+version = "1.0.0"
+description = "Explain cron expressions in plain English"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.7"
+authors = [{ name = "Jerrytriple8" }]
+keywords = ["cron", "crontab", "scheduler", "devops", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+cron-explainer = "cron_explainer:main"
+cronexplain = "cron_explainer:main"
+
+[project.urls]
+Homepage = "https://github.com/Jerrytriple8/cron-explainer"
+Repository = "https://github.com/Jerrytriple8/cron-explainer"
